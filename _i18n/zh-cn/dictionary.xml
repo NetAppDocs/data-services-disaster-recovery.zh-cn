@@ -981,12 +981,10 @@
   <block id="3849da8702f93c4c73b8b2d18d7d3b4d" category="list-text">选择“虚拟机”。</block>
   <block id="2e91c6382e139b4d3b0307917725df9c" category="list-text">查看虚拟机信息。</block>
   <block id="e149f52ef3987c9798fc0b5e92f0d94c" category="doc">使用NetApp Disaster Recovery将应用程序迁移到另一个站点</block>
-  <block id="c1845ff7083c49cb3022e9cb477f265b" category="summary">NetApp Disaster Recovery是一种基于云的灾难恢复服务，可自动执行灾难恢复工作流程。您可以监控所有灾难恢复工作并确定其进度。</block>
   <block id="45b443b335251cfe162de8423d5b2021" category="doc">监控NetApp Disaster Recovery作业</block>
   <block id="b2885babde6f690716af50f947f38fa4" category="list-text">从菜单中选择*作业监控*。</block>
   <block id="19a2cef623f0e702dd97e37e1bddd114" category="list-text">要刷新信息，请选择*刷新*。</block>
   <block id="24391a0c4e58147fa07febdb32887a1a" category="section-title">取消作业</block>
-  <block id="860b70267867fe6caf0f4adfd247b3e2" category="list-text">从NetApp Console左侧导航栏中，选择 *保护* &gt; *灾难恢复*。</block>
   <block id="49e474835558193a9bed54c7dadf777e" category="paragraph">该作业必须处于“进行中”或“排队”状态。</block>
   <block id="5542a31575b0db973ecf1e27638145e5" category="doc">使用NetApp Disaster Recovery将应用程序复制到另一个站点</block>
   <block id="4fcb591c27b70823ff71112c0db6af4f" category="summary">查看灾难恢复报告可以帮助您分析灾难恢复准备情况。预先设计的报告包括故障转移和故障回复的摘要、所有站点的复制详细信息以及过去一年的作业详细信息。</block>
@@ -1841,7 +1839,6 @@
   <block id="3e323562bd488e4cbd90a025b9424181" category="section-title">2026 年 6 月 08 日</block>
   <block id="0926e17414694f3b4201b416c6c4a6ca" category="paragraph">版本 4.3.4</block>
   <block id="f5fa15f6901bb980064f0a1e081fbfb7" category="list-text">在测试故障转移页面中，选择测试故障转移的快照：选择 **立即拍摄快照** 或 **选择** 以选择现有快照。如果选择 **选择**，请选择现有快照。</block>
-  <block id="e363882b79ccd237ac1f4dd679c679c2" category="paragraph">您可以取消正在进行的作业或处于队列状态的作业（如果作业处于停滞状态），或者对待定操作进行优先级排序。</block>
   <block id="caf5841d5a0afa8a150bf6da9c22fc2f" category="list-text">在工作负载下拉菜单中，将过滤器设置为 *Kubernetes*。</block>
   <block id="86839797735bfc02dea42929601e887a" category="list-text">在"设置"窗口中，根据需要编辑字段。</block>
   <block id="83cfc8bb47b46515d41842fa32fa608b" category="list-text">要自定义发现计划，请选中 *启用计划发现* 框。选择开始发现的日期以及发现的时间间隔（以小时和分钟为单位）。</block>
@@ -1906,7 +1903,6 @@
   <block id="f45e2c030a4c208e00f685932255a3ca" category="paragraph">要查看复制计划详细信息，请选择*查看所有复制计划*。</block>
   <block id="c829e7823834805c5cfdbad004224956" category="list-text">查看*最近的警告和作业*以查看最近执行的作业和警告及其相关状态。选择*查看所有作业*以查看所有作业。</block>
   <block id="cb616e9285bb30b93344966fddafd029" category="list-text">查看 *Discovery and protection status*，以了解已发现工作负载的数量，以及按类型分列的受保护与未受保护工作负载的数字明细。您还可以按类型查看所有工作负载的已发现总容量。</block>
-  <block id="69ebf4461fc9429dbfcd7813c2832c6a" category="list-text">选择操作菜单，然后选择**取消作业**。</block>
   <block id="c6f5d2645082be603586c7fcecedd01e" category="doc">在 NetApp Disaster Recovery 中创建报告</block>
   <block id="466b68043567b88303b6c00217b4aeb5" category="paragraph">报告下载链接在生成后六小时内有效。</block>
   <block id="c5cbff21ca879b1c12f07a2c7ced7d25" category="list-text">登录到 <block ref="3127a7e60ca42a30e72a85e6e4e87658" category="inline-link-macro-rx"></block>。</block>
@@ -2834,4 +2830,15 @@
   <block id="67582bf168c69167e5196885e4690704" category="paragraph">如果选择 *Delete*，请选择要与复制计划一起删除的关联快照或元数据：*Delete primary snapshots*、*Delete secondary snapshots* 或 *Delete snapshot metadata*。在文本框中输入 "delete" 以确认操作，然后选择 *Delete*。</block>
   <block id="8f16177ab00235f59e48b3f88600dc4e" category="sidebar">云灾难恢复是保护工作负载免受站点中断和数据损坏事件（例如勒索软件）影响的一种具有弹性且经济高效的方式。借助 NetApp Disaster Recovery，您可以通过将运行 ONTAP 存储的本地 VMware 和 Kubernetes 工作负载复制到灾难恢复站点（例如另一个本地站点，或者对于 VMware 工作负载，复制到公有云中的 VMware 软件定义数据中心）来保护这些工作负载。</block>
   <block id="ca3da73b82227265cf5cad362eba88f9" category="sidebar">使用 NetApp Disaster Recovery，您可以将运行 ONTAP 存储的本地 VMware 和 Kubernetes 工作负载复制到灾难恢复站点。</block>
+  <block id="a022cebca1f841a4a75654f3e54a623b" category="doc">重新运行作业时的作业监控增强</block>
+  <block id="c5473f86ef99f2b81306aec2f780c239" category="paragraph">如果重新运行某些失败、取消或超时的操作，NetApp Disaster Recovery 现在会将这些操作注册为新作业，并标识启动操作的用户。以前，Disaster Recovery 在初始作业下列出了新作业。只要请求未被编辑，此增强功能就会为 Disaster Recovery 中的作业创建更明显的审计跟踪。它仅适用于发现、重新同步、合规性、保护、复制计划和备份保留作业。重新运行故障恢复、故障转移和迁移操作未列为新作业。只有重新运行链中的最新作业才符合条件，并且最多可以在正在运行的作业后面排队进行一次重新运行。</block>
+  <block id="85aac6cb5b462503919fc861b656a1fa" category="inline-link-macro">在灾难恢复中监控作业</block>
+  <block id="762e29bb52300aa24d22073f79b3d226" category="paragraph">有关详细信息，请参见<block ref="23d16b59790b4ad5fc943f7449cf33c5" category="inline-link-macro-rx"></block>。</block>
+  <block id="e370f8f4d5db9e4f93257ac02adddec3" category="section-title">2026年11月9日</block>
+  <block id="6c6def1e063357d2dbcb737904433f45" category="paragraph">版本 4.3.9</block>
+  <block id="6c0cf6e0bcdd11f211b4e682480a409b" category="summary">监控 NetApp Disaster Recovery 中的作业以查看其历史记录、审核用户操作并跟踪可能出现问题或超时的操作。</block>
+  <block id="a0b10368604904a36461ecb27e11a658" category="section-title">关于作业监控</block>
+  <block id="8dec9ccdd6e1ed3c94d0a2f1aa6d21a8" category="paragraph">如果重新运行失败、取消或超时的发现、重新同步、合规性、保护、复制计划或备份保留作业，Disaster Recovery 会将重新运行注册为新作业，并记录发起该作业的用户，以便查看谁执行了每个操作。故障恢复、故障转移和迁移操作的重新运行列在原始作业下，并且未列出发起重新运行的用户。</block>
+  <block id="f93bdc0664253a11e5d06cbc704f8d85" category="paragraph">如果作业卡住或需要优先执行待定操作，则可以取消正在进行或排队的作业。</block>
+  <block id="d89601481d21a5b4c57d9d0c59bcbce3" category="list-text">选择操作菜单，然后选择**取消作业**。</block>
 </blocks>

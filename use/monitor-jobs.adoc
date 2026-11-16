@@ -2,7 +2,7 @@
 sidebar: sidebar 
 permalink: use/monitor-jobs.html 
 keywords: disaster recovery, bluexp disaster recovery, failover, failback, replicate, fail over, fail back, vmware, vcenter, monitor, bluexp 
-summary: NetApp Disaster Recovery是一种基于云的灾难恢复服务，可自动执行灾难恢复工作流程。您可以监控所有灾难恢复工作并确定其进度。 
+summary: 监控 NetApp Disaster Recovery 中的作业以查看其历史记录、审核用户操作并跟踪可能出现问题或超时的操作。 
 ---
 = 监控NetApp Disaster Recovery作业
 :hardbreaks:
@@ -13,6 +13,13 @@ summary: NetApp Disaster Recovery是一种基于云的灾难恢复服务，可�
 
 [role="lead"]
 监控 NetApp Disaster Recovery 作业以查看其历史记录、状态和详细信息。跟踪作业状态和进度，可让您在失败或停滞的操作影响恢复就绪状态之前及时发现这些操作。
+
+
+
+[[about-job-monitoring]]
+== 关于作业监控
+
+如果重新运行失败、取消或超时的发现、重新同步、合规性、保护、复制计划或备份保留作业，Disaster Recovery 会将重新运行注册为新作业，并记录发起该作业的用户，以便查看谁执行了每个操作。故障恢复、故障转移和迁移操作的重新运行列在原始作业下，并且未列出发起重新运行的用户。
 
 
 
@@ -39,12 +46,12 @@ TIP: 当您查看作业详细信息时，Disaster Recovery 将显示启动作业
 [[cancel-a-job]]
 == 取消作业
 
-您可以取消正在进行的作业或处于队列状态的作业（如果作业处于停滞状态），或者对待定操作进行优先级排序。
+如果作业卡住或需要优先执行待定操作，则可以取消正在进行或排队的作业。
 
 *必需的 NetApp Console 角色* 需要超级管理员、灾难恢复管理员、灾难恢复故障转移管理员或灾难恢复应用程序管理员角色才能执行此任务。link:https://docs.netapp.com/us-en/console-setup-admin/reference-iam-disaster-rec-roles.html["了解NetApp Disaster Recovery中的用户角色和权限"^].link:https://docs.netapp.com/us-en/console-setup-admin/reference-iam-predefined-roles.html["了解所有服务的NetApp Console访问角色"^].
 
 .步骤
-. 从NetApp Console左侧导航栏中，选择 *保护* > *灾难恢复*。
+. 从NetApp Console左侧导航中，选择 *保护* > *灾难恢复*。
 . 从菜单中选择*作业监控*。
 . 在作业监控页面上，记下要取消的作业的 ID。
 +
