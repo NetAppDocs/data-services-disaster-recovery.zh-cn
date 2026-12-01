@@ -109,6 +109,9 @@ summary: NetApp Disaster Recovery是一种基于云的灾难恢复服务，可�
 
 
 
+NOTE: 对于 VMware 工作负载，源虚拟机的媒体访问控制（MAC）地址在故障转移和故障恢复时会保留。
+
+
 TIP: 对于 VMware 工作负载，在故障转移开始后，您可以在灾难恢复站点的 vCenter 中看到已恢复的虚拟机（虚拟机、网络和数据存储）。默认情况下，虚拟机将恢复到 Workload 文件夹。
 
 [role="tabbed-block"]

@@ -1,0 +1,33 @@
+---
+sidebar: sidebar 
+permalink: reference/console-local-scale 
+keywords: disaster recovery, console local, netapp console local, on-premises, scale 
+summary: 了解在NetApp Disaster Recovery中使用多个控制台代理的要求。 
+---
+= 了解适用于本地 NetApp Console 的 NetApp Disaster Recovery 中的恢复性能
+:hardbreaks:
+:allow-uri-read: 
+:icons: font
+:imagesdir: ../media/use/
+
+
+
+
+[[vmware-performance]]
+== VMware 性能
+
+| 规模 | 租户运行作业容量 | 每个计划的虚拟机 | - | - | - | | 小 | 20 | 100 | 中 | 30 | 125 | 大 | 50 | 200
+
+
+
+[[kubernetes]]
+== Kubernetes
+
+| 规模 | 租户运行作业容量 | 每个计划的应用程序 | - | - | - | | 小 | 20 | 6 | 中 | 30 | 6 | 大 | 50 | 6
+
+
+
+[[other-notes]]
+== 其他备注
+
+备份间隔：最少 30 分钟。合规间隔：最少 30 分钟。发现间隔：30 分钟是可以接受的。每个数据存储的虚拟机：20 到 30 个，如果是 VmWare，最多 4 个 RG，如果是 Kubernetes，最多 6 个 RGS/Apps

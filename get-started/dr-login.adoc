@@ -41,8 +41,7 @@ image:draas-landing6-free-trial.png["Disaster Recovery 的登录页面屏幕截�
 否则，将显示灾难恢复仪表板。
 
 +
-** 如果您尚未添加 NetApp Console 代理，请添加一个。有关详细信息，请参阅 https://docs.netapp.com/us-en/console-setup-admin/concept-connectors.html["了解控制台代理"^]。
-** 如果您是拥有现有代理的 Console 用户，当您选择 *Disaster recovery* 时，将显示有关注册的消息。
+** 对于 NetApp Console，如果尚未添加 Console 代理，请添加一个。有关详细信息，请参阅 https://docs.netapp.com/us-en/console-setup-admin/concept-connectors.html["了解控制台代理"^]。如果您是拥有现有代理的 NetApp Console 用户，当您选择 *灾难恢复* 时，会显示有关注册的消息。
 ** 如果您已经在使用该服务，当您选择“灾难恢复”时，就会出现仪表板。
 +
 image:dr-dashboard.png["灾难恢复仪表板"]

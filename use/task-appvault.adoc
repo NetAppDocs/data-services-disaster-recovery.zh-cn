@@ -26,7 +26,8 @@ NetApp Disaster Recovery 工作负载与 Kubernetes 配合使用 AppVault，这�
 .步骤
 . 在 Disaster Recovery 中，从侧边栏中选择*设置*。
 . 在 AppVault 卡中，选择 *+ Add AppVault*。
-. 输入 *名称* 并选择 AppVault 应连接到的 *Console agent*。
+. 为 AppVault 输入*名称*。
+. 对于 NetApp Console 部署，选择 AppVault 应连接到的 *Console 代理*。对于 NetApp Console 本地部署，无需 Console 代理。
 . 选择云*提供商*来托管*AppVault*。
 . 根据提供程序选择，Disaster Recovery 将填充现有配置的云订阅。
 +

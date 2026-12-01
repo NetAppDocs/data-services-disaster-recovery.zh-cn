@@ -1,7 +1,7 @@
 ---
 sidebar: sidebar 
 permalink: get-started/dr-prerequisites.html 
-keywords: what are disaster recovery requirements, disaster recovery prerequisites, bluexp, disaster recovery, vmware, kubernetes, trident protect 
+keywords: what are disaster recovery requirements, disaster recovery prerequisites, bluexp, disaster recovery, vmware, kubernetes, trident protect, netapp console local 
 summary: 在使用 NetApp Disaster Recovery 之前，请确保您的环境满足 ONTAP 存储、VMware vCenter 集群或 Kubernetes 集群以及 NetApp Console 要求。 
 ---
 = NetApp Disaster Recovery前提条件
@@ -13,6 +13,8 @@ summary: 在使用 NetApp Disaster Recovery 之前，请确保您的环境满足
 
 [role="lead"]
 在设置之前验证存储、vCenter 或 Kubernetes 集群以及控制台先决条件，以便工作负载为复制和恢复做好准备。
+
+请注意，对于 NetApp Console 本地，仅支持本地到本地恢复。
 
 
 
@@ -155,6 +157,9 @@ TIP: 要将灾难恢复与 Amazon Elastic VMware Service (EVS) 一起使用，�
 
 [[create-the-netapp-console-agent]]
 === 创建NetApp Console代理
+
+
+IMPORTANT: 对于本地 NetApp Console，不需要 Console 代理。
 
 控制台代理是一个软件组件，使控制台能够与您的 ONTAP 存储和 VMware vCenter 集群或 Kubernetes 集群进行通信。它是灾难恢复正常运行所必需的。该代理驻留在您的专用网络（本地数据中心或云 VPC）中，并与您的 ONTAP 存储实例以及任何其他服务器和应用程序组件进行通信。对于灾难恢复，这是指访问您的托管 vCenter 集群或 Kubernetes 集群。
 

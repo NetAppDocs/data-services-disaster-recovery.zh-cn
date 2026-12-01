@@ -110,7 +110,8 @@ TIP: 要查看存储类，请在命名空间上运行 CLI 命令 `kubectl get pv
 
 . 选择*添加 AppVault*以创建将保存保护数据的 AppVault。您也可以从“设置”页面link:task-appvault.html["管理 AppVaults"]。
 +
-.. 输入 *名称* 并选择 AppVault 应连接到的 *Console agent*。
+.. 为 AppVault 输入*名称*。
+.. 对于 NetApp Console 部署，选择 AppVault 应连接到的 *Console 代理*。
 .. 选择云*提供商*来托管 AppVault。
 .. 根据提供程序选择，Disaster Recovery 将填充现有配置的云订阅。
 +

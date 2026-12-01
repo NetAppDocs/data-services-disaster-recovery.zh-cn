@@ -1,7 +1,7 @@
 ---
 sidebar: sidebar 
 permalink: use/monitor-jobs.html 
-keywords: disaster recovery, bluexp disaster recovery, failover, failback, replicate, fail over, fail back, vmware, vcenter, monitor, bluexp 
+keywords: disaster recovery, bluexp disaster recovery, failover, failback, replicate, fail over, fail back, vmware, vcenter, monitor 
 summary: 监控 NetApp Disaster Recovery 中的作业以查看其历史记录、审核用户操作并跟踪可能出现问题或超时的操作。 
 ---
 = 监控NetApp Disaster Recovery作业
@@ -19,7 +19,7 @@ summary: 监控 NetApp Disaster Recovery 中的作业以查看其历史记录、
 [[about-job-monitoring]]
 == 关于作业监控
 
-如果重新运行失败、取消或超时的发现、重新同步、合规性、保护、复制计划或备份保留作业，Disaster Recovery 会将重新运行注册为新作业，并记录发起该作业的用户，以便查看谁执行了每个操作。故障恢复、故障转移和迁移操作的重新运行列在原始作业下，并且未列出发起重新运行的用户。
+如果您重新运行失败、取消或超时的发现、重新同步、合规性、保护、复制计划或备份保留作业，灾难恢复会将重新运行注册为新作业。对于尚未脱敏的请求，该作业会标识发起重新运行的用户，以便您可以查看是谁执行了该操作。故障恢复、故障转移和迁移操作的重新运行会列在原始作业下，并且不会列出发起重新运行的用户。
 
 
 

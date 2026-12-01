@@ -15,7 +15,7 @@ summary: 在 NetApp Disaster Recovery 中创建灾难恢复计划之前，您需
 在创建灾难恢复计划之前，请在 NetApp Disaster Recovery 中添加要保护的站点。站点是 vCenter 服务器或 Kubernetes 集群的集合，无论是在本地还是在云中。添加生产站点和灾难恢复站点，以便 Disaster Recovery 可以协调用于恢复的资源。
 
 
-TIP: 确保源和目标都使用相同的 NetApp Console 代理。
+TIP: 对于 NetApp Console，确保源和目标使用相同的 NetApp Console 代理。
 
 *需要 NetApp Console 角色* 要执行此任务，需要超级管理员或灾难恢复管理员角色。link:https://docs.netapp.com/us-en/console-setup-admin/reference-iam-disaster-rec-roles.html["了解NetApp Disaster Recovery中的用户角色和权限"^].link:https://docs.netapp.com/us-en/console-setup-admin/reference-iam-predefined-roles.html["了解所有服务的NetApp Console访问角色"^].
 
@@ -88,7 +88,7 @@ image::site-type-toggle.png[站点类型切换的屏幕截图]
 
 . 选择要将 Kubernetes 集群添加到的站点。选择站点的操作菜单，然后选择 **添加集群**。
 . 在站点页面中，选择站点的操作菜单，然后选择 *添加 vCenter*。
-. 确保 *Site* 正确。从下拉菜单中选择 *Console agent*。
+. 确保*站点*正确。对于 NetApp Console，请从下拉菜单中选择 *Console 代理*。
 . 添加 *vCenter IP 地址*、*端口*号、*vCenter 用户名*和 *vCenter 密码*。
 +
 ** 对于 Google Cloud VMware Engine，从下拉菜单中选择 *项目*、*区域*、*私有云* 和 *子网*。

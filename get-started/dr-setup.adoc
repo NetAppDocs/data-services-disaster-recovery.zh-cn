@@ -124,9 +124,7 @@ https://www.vmware.com/products/vmc-on-aws.html["AWS 上的 VMware Cloud"^]为 A
 [[private-cloud]]
 == 私有云
 
-您可以使用灾难恢复来保护托管在一个或多个 vCenter 群集上的 VMware 虚拟机，方法是将虚拟机数据存储复制到同一私有数据中心中的另一个 vCenter 群集，或复制到远程私有或主机托管数据中心。
-
-对于本地到本地的情况，请在其中一个物理站点安装控制台代理。
+您可以使用灾难恢复来保护托管在一个或多个 vCenter 群集上的 VMware 虚拟机，方法是将虚拟机数据存储复制到同一专用数据中心中的另一个 vCenter 群集，或复制到远程专用或托管数据中心。对于 NetApp Console 中的本地到本地情况，请在其中一个物理站点安装 Console 代理。
 
 灾难恢复支持使用以太网和 TCP/IP 的站点到站点复制。确保有足够的带宽来支持生产站点虚拟机上的数据更改率，以便在恢复点目标 （RPO） 时间范围内将所有更改复制到灾难恢复站点。
 
@@ -135,7 +133,7 @@ https://www.vmware.com/products/vmc-on-aws.html["AWS 上的 VMware Cloud"^]为 A
 [[get-ready-for-on-premises-to-on-premises-protection]]
 === 为本地到本地保护做好准备
 
-在为本地到本地保护设置灾难恢复之前，请确保满足以下要求：
+在 NetApp Console 或 NetApp Console local 中为本地到本地保护设置灾难恢复之前，请确保满足以下要求：
 
 * ONTAP存储
 +

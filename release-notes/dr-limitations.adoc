@@ -1,7 +1,7 @@
 ---
 sidebar: sidebar 
 permalink: release-notes/dr-limitations.html 
-keywords: disaster recovery, bluexp 
+keywords: disaster recovery, bluexp, netapp console local, discovery, issues 
 summary: 已知限制标识了此版本服务不支持或无法与其正确互操作的平台、设备或功能。 
 ---
 = NetApp Disaster Recovery 中的已知限制
@@ -32,7 +32,7 @@ summary: 已知限制标识了此版本服务不支持或无法与其正确互�
 
 如果需要从NetApp Disaster Recovery中删除ONTAP FSx 集群，请完成以下步骤：
 
-. 在NetApp Console代理中，使用云提供商的连接选项，连接到控制台代理运行的 Linux VM，使用 `docker restart occm`命令。
+. 对于 NetApp Console 部署，在 NetApp Console 代理中，使用云提供商的连接选项，连接到 Console 代理运行所在的 Linux 虚拟机，使用  `docker restart occm` 命令重新启动 “occm” 服务。
 
 
 参考 https://docs.netapp.com/us-en/console-setup-admin/task-managing-connectors.html#connect-to-the-linux-vm["管理现有的控制台代理"^]。
@@ -54,4 +54,14 @@ summary: 已知限制标识了此版本服务不支持或无法与其正确互�
 
 * 运行故障转移测试后，至少需要等待 52 小时才能删除克隆卷。您必须手动删除该卷。  52 小时后，您可以再次测试故障转移。
 * 如果挂载操作的任何部分失败，故障转移将不会成功，作业将超时。  Google 最多需要三天时间来调查该问题，在此期间，vCenter 上所有与数据存储相关的操作都会被阻止。
+
+
+
+
+[[limitations-with-netapp-console-local]]
+== NetApp Console 本地的限制
+
+* NetApp Console 本地部署不支持电子邮件通知。
+* 仅支持本地到本地灾难恢复。
+* 您必须为本地 NetApp Console 使用自带许可证（BYOL）。
 

@@ -19,7 +19,7 @@ summary: 只需几个步骤即可开始使用NetApp Disaster Recovery服务。
 部署 Console agent 和分配权限需要 _Super admin_ 或 _Organization admin_ 角色。
 
 [role="quick-margin-list"]
-* link:https://docs.netapp.com/us-en/console-setup-admin/concept-agent-install-options.html["部署 Console 代理"^]
+* link:https://docs.netapp.com/us-en/console-setup-admin/concept-agent-install-options.html["对于 NetApp Console 中的灾难恢复，请部署 Console 代理"^]
 * link:https://docs.netapp.com/us-en/console-setup-admin/reference-iam-disaster-rec-roles.html["查看 Disaster Recovery 用户角色并将权限分配给需要这些角色的用户"^]
 * link:../get-started/dr-prerequisites.html["确保您的系统满足这些要求"]
 * 确保您满足工作负载类型的相应要求：

@@ -24,4 +24,4 @@ NetApp Disaster Recovery代理实施需要使用 HTTPS 协议在控制台代理�
 
 您可以随时停止免费试用，也可以等到试用期结束。
 
-看 https://docs.netapp.com/us-en/data-services-disaster-recovery/get-started/dr-licensing.html#end-the-free-trial["结束免费试用"]。
+请参阅 https://docs.netapp.com/us-en/data-services-disaster-recovery/get-started/dr-licensing.html#30-day-free-trial["结束免费试用"]。

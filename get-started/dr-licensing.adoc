@@ -12,7 +12,7 @@ summary: 使用NetApp Disaster Recovery，您可以使用不同的许可计划�
 
 
 [role="lead"]
-NetApp Disaster Recovery 提供多种许可选项，包括免费试用、按需付费订阅以及自带许可证（BYOL）。在配置灾难恢复之前，请确认您的许可模式，以确保服务满足您的组织需求。
+NetApp Disaster Recovery 提供多种许可选项，包括免费试用、按需付费订阅以及自带许可证（BYOL）。在配置灾难恢复之前，请确认您的许可模式，以确保该服务满足您的组织需求，特别是当您使用需要 BYOL 许可证的本地 NetApp Console 时。
 
 *需要 NetApp Console 角色* 需要超级管理员、灾难恢复管理员或灾难恢复应用程序管理员角色才能执行此任务。link:https://docs.netapp.com/us-en/console-setup-admin/reference-iam-disaster-rec-roles.html["了解NetApp Disaster Recovery中的用户角色和权限"^].link:https://docs.netapp.com/us-en/console-setup-admin/reference-iam-predefined-roles.html["了解所有服务的NetApp Console访问角色"^].
 
@@ -21,19 +21,40 @@ NetApp Disaster Recovery 提供多种许可选项，包括免费试用、按需�
 [[licensing-options]]
 == 许可选项
 
-可以使用以下许可选项：
+灾难恢复提供<<_30_day_free_trial>>。试用到期后，您必须购买许可证才能继续在 NetApp Console 或 NetApp Console local 中使用灾难恢复。您可以使用以下许可选项：
 
-* 注册即可获得 30 天免费试用。
-* 购买 Amazon Web Services (AWS) Marketplace 或 Microsoft Azure Marketplace 的即用即付 (PAYGO) 订阅。
-* 自带许可证 (BYOL)，即您从NetApp销售代表处获得的NetApp许可证文件 (NLF)。您可以使用许可证序列号在NetApp Console中激活 BYOL。
+[cols="20,60,20"]
+|===
+| 许可证类型 | 描述 | 适用性 
+
+
+| link:#purchase-a-byol-license-through-netapp["*自带许可证（BYOL）*"] | 从您的 NetApp 销售代表处获取 NetApp 许可证文件（NLF）。您可以使用许可证序列号在 NetApp Console 或 NetApp Console local 中激活 BYOL。  a| 
+* NetApp Console
+* NetApp Console 本地
 
 
 
-NOTE: 当至少有一个虚拟机或 Kubernetes 资源具有复制计划时，灾难恢复费用将基于源站点上的已用容量。故障转移数据存储的容量不包含在容量限额中。对于 BYOL，如果数据超出允许的容量，则在您获得额外的容量许可证或在 NetApp Console 中升级许可证之前，服务中的操作将受到限制。
 
+| link:#purchase-a-marketplace-license["*现收现付（PAYGO）*"] | 从超大规模服务商市场（例如 AWS Marketplace）购买许可证。  a| 
+* 仅限 NetApp Console
+
+
+|===
 link:https://docs.netapp.com/us-en/console-licenses-subscriptions/concept-licenses-subscriptions.html["了解有关订阅的更多信息"^]。
 
-免费试用结束或许可证到期后，您仍然可以在服务中执行以下操作：
+
+
+[[how-charges-are-calculated]]
+== 费用的计算方式
+
+当至少有一个虚拟机或 Kubernetes 资源具有复制计划时，灾难恢复费用将基于源站点上的已用容量。故障转移数据存储的容量不包含在容量限额中。对于 BYOL，如果数据超出允许的容量，则在您获得额外的容量许可证或在 NetApp Console 中升级许可证之前，服务中的操作将受到限制。
+
+
+
+[[service-availability-after-license-expiration]]
+== 许可证到期后的服务可用性
+
+许可证过期或免费试用期过期后，您对灾难恢复的访问权限将受到限制。仅支持以下操作：
 
 * 查看任何资源，例如工作负载或复制计划。
 * 删除任何资源，例如工作负载或复制计划。
@@ -42,44 +63,84 @@ link:https://docs.netapp.com/us-en/console-licenses-subscriptions/concept-licens
 
 
 
-[[try-it-out-using-a-30-day-free-trial]]
-== 使用 30 天免费试用版进行尝试
+[[30-day-free-trial]]
+== 30天免费试用
 
-您可以通过 30 天的免费试用版来体验灾难恢复。
+您可以通过 30 天免费试用来体验灾难恢复。
 
 
 NOTE: 试用期间不实施任何容量限制。
 
-试用期结束后，若要继续，您需要购买 BYOL 许可证或 PAYGO AWS 订阅。您可以随时获得许可证，并且在试用期结束之前不会向您收费。
+要在试用期结束后继续使用，您需要购买 BYOL 许可证或 PAYGO 订阅。您可以随时获取许可证，并且在试用期结束之前不会向您收取费用。
 
 在试用期间，您可以使用全部功能。
 
-.步骤
-. 登录 https://console.netapp.com/["NetApp Console"^]。
-. 从NetApp Console左侧导航中，选择 *保护* > *灾难恢复*。
+.激活免费试用
+. 对于 NetApp Console，请登录到 https://console.netapp.com/["NetApp Console"^]。对于 NetApp Console local，请登录到您的 NetApp Console 本地实例。
+. 在左侧导航栏中，选择*保护* > *灾难恢复*。
 +
 如果这是您第一次登录此服务，则会出现登录页面。
 
 +
 image:draas-landing6-free-trial.png["Disaster Recovery 的登录页面屏幕截图"]
 
-. 如果您尚未为其他服务添加控制台代理，请添加一个。
-+
-要添加控制台代理，请参阅 https://docs.netapp.com/us-en/console-setup-admin/concept-connectors.html["了解控制台代理"^]。
-
-. 设置代理后，在灾难恢复登录页面中，用于添加代理的按钮将更改为用于开始免费试用的按钮。选择*开始免费试用*。
+. 对于本地 NetApp Console，不需要 Console 代理；请跳至下一步。对于 NetApp Console，必须添加 Console 代理。如需了解操作方法，请参阅 https://docs.netapp.com/us-en/console-setup-admin/concept-connectors.html["了解控制台代理"^]。
+. 选择*开始免费试用*。
 . 首先添加主站点和灾难恢复站点。
 +
 有关详细信息，请参见 link:../use/sites-add.html["添加站点"]。
 
 
 
+试用期将在 30 天后自动过期，但您可以选择提前结束。展开说明以了解如何操作。
+
+.结束试用
+[#end-the-free-trial%collapsible]
+====
+. 在灾难恢复中，选择 *免费试用 - 查看详细信息*。
+. 在下拉详细信息中，选择*结束免费试用*。
++
+image:draas-trial-end3.png["结束免费试用页面"]
+
+. 如果您想删除所有数据，请选中*结束免费试用后立即删除数据*。
++
+这将删除所有计划、复制计划、资源组、vCenters、Kubernetes 集群和站点。审核数据、操作日志和作业历史记录将保留到产品生命周期结束。
+
++
+
+NOTE: 如果您在未购买许可证或订阅且未请求删除数据的情况下结束免费试用，灾难恢复将在免费试用结束后 60 天删除您的所有数据。
+
+. 在文本框中输入“结束试用”。
+. 选择*结束*。
 
 
-[[after-the-trial-ends-subscribe-through-one-of-the-marketplaces]]
-== 试用期结束后，通过其中一个市场进行订阅
+====
 
-免费试用结束后，您可以从NetApp购买许可证，也可以通过 AWS Marketplace 或 Microsoft Azure Marketplace 订阅。此过程提供了如何在其中一个市场中直接订阅的高级概述。
+
+[[purchase-a-license]]
+== 购买许可证
+
+免费试用结束后，您可以从 NetApp 购买许可证，或者通过市场订阅。
+
+要将灾难恢复与本地 NetApp Console 结合使用，您必须使用 BYOL 许可证；对于 NetApp Console，您可以使用 PAYGO 或 BYOL 许可证。
+
+
+
+[[purchase-a-byol-license-through-netapp]]
+=== 通过 NetApp 购买 BYOL 许可证
+
+使用 BYOL 许可证时，您需通过 NetApp 销售代表购买许可证。您将获得一个 NetApp 许可证文件 （NLF），需将其添加到 NetApp Console 中。A
+
+您可以使用 NetApp Console 或 NetApp Console 本地部署来管理 BYOL 许可证。您可以从控制台添加新许可证、更新现有许可证和查看许可证状态。
+
+https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-data-services-licenses.html["了解有关添加许可证的信息"^]。
+
+
+
+[[purchase-a-marketplace-license]]
+=== 购买市场许可证
+
+您可以通过超大规模云服务商市场购买 PAYGO 许可证，通常为年度期限。
 
 .步骤
 . 在灾难恢复中，您会看到一条消息，提示免费试用即将到期。在消息中，选择*订阅或购买许可证*。
@@ -99,55 +160,22 @@ image:dr-licensing-payment-methods.png["灾难恢复付款方式页面"]
 
 
 
-[[after-the-trial-ends-purchase-a-byol-license-through-netapp]]
-== 试用结束后，通过NetApp购买 BYOL 许可证
+[[update-your-license]]
+== 更新您的许可证
 
-试用结束后，您可以通过NetApp销售代表购买许可证。
-
-如果您自带许可证 (BYOL)，则设置包括购买许可证、获取NetApp许可证文件 (NLF) 以及将许可证添加到NetApp Console。
-
-
-
-[[add-the-license-to-the-netapp-console]]
-=== 将许可证添加到 NetApp Console
-
-从 NetApp 销售代表处购买灾难恢复许可证后，您可以在控制台中管理许可证。
-
-https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-data-services-licenses.html["了解如何使用NetApp Console添加许可证"^]。
-
-
-
-[[update-your-license-when-it-expires]]
-== 许可证到期时更新
-
-如果您的许可期限已接近到期日期，或者您的许可容量已达到上限，您将在灾难恢复 UI 中收到通知。您可以在灾难恢复许可证到期前对其进行更新，以免影响您正常使用该服务。
+请确保您的许可证处于最新状态，以保持对灾难恢复的访问权限并保持灾难恢复计划处于活动状态。如果您的许可证即将到期，或者您的许可容量已达到限制，您将在灾难恢复 UI 中收到通知。请在灾难恢复许可证过期前对其进行更新，以免服务中断。
 
 
 TIP: 此消息也会出现在NetApp Console和 https://docs.netapp.com/us-en/console-setup-admin/task-monitor-cm-operations.html#monitoring-operations-status-using-the-notification-center["通知"]。
 
-https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-data-services-licenses.html["了解如何使用NetApp Console更新许可证"^]。
+有关详细信息，请参见 link:https://docs.netapp.com/us-en/console-licenses-subscriptions/task-manage-data-services-licenses.html["在 NetApp Console 中更新许可证"^]。
 
 
 
-[[end-the-free-trial]]
-== 结束免费试用
+[[more-information]]
+== 更多信息
 
-您可以随时停止免费试用，也可以等到试用期结束。
-
-.步骤
-. 在灾难恢复中，选择 *免费试用 - 查看详细信息*。
-. 在下拉详细信息中，选择*结束免费试用*。
-+
-image:draas-trial-end3.png["结束免费试用页面"]
-
-. 如果您想删除所有数据，请选中*结束免费试用后立即删除数据*。
-+
-这将删除所有计划、复制计划、资源组、vCenters、Kubernetes 集群和站点。审核数据、操作日志和作业历史记录将保留到产品生命周期结束。
-
-+
-
-NOTE: 如果您终止免费试用，但没有请求删除数据，也没有购买许可证或订阅，则灾难恢复会在免费试用结束后 60 天删除您的所有数据。
-
-. 在文本框中输入“结束试用”。
-. 选择*结束*。
+* link:https://docs.netapp.com/us-en/console-licenses-subscriptions/concept-licenses-subscriptions.html["了解许可证和订阅"^]
+* link:https://aws.amazon.com/marketplace/pp/prodview-q7dg6zwszplri["AWS 市场中的 NetApp Intelligent Services"^]
+* link:https://marketplace.microsoft.com/en-us/product/netapp.netapp-bluexp["Azure 市场中的 NetApp Intelligent Services"^]
 
